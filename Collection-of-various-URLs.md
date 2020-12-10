@@ -3,3 +3,4 @@
  - [about pom.xml japanese version](https://qiita.com/tedkuma/items/4afa46e76582dce67f58)
  - [SpringFW to Spring-bootFW](https://www.slipp.net/wiki/pages/viewpage.action?pageId=25527284)
  - [about Freemarker](https://sjh836.tistory.com/132)
+ - [개발자모드에서의 자바스크립트 디버깅](https://subicura.com/2018/02/14/javascript-debugging.html)
